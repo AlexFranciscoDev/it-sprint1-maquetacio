@@ -2,16 +2,61 @@
     Aquí va tu código CSS
 */
 
+/* 1. Typography */
+
 @font-face {
-    font-family: "Inter";
-    src: url("../assets/fonts/Inter-VariableFont_opsz,wght.ttf")
-        format("truetype");
-    font-weight: 100 900;
-    font-style: normal;
-    font-display: swap;
+  font-family: "Inter";
+  src: url("../assets/fonts/Inter-VariableFont_opsz,wght.ttf")
+    format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
 }
 
-h2 {
-    font-family: "Inter", Helvetica, Arial, sans-serif;
-    font-weight: 400;
+/* 2. Design Tokens */
+:root {
+  /* Colors */
+  --color-background: #000000;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #bdbdbd;
+  --color-accent-primary: #6c83ff;
+  --color-accent-secondary: #ffa98e;
+  --color-border: #666666;
+
+  /* Font family */
+  --font-family-base: "Inter", Helvetica, Arial, sans-serif;
+
+  /* Font weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  /* Font sizes */
+  --font-size-h1: clamp(2.5rem, 8vw, 7rem);
+  --font-size-h2: clamp(1.75rem, 4vw, 3.5rem);
+  --font-size-h3: clamp(1.25rem, 2vw, 1.5rem);
+  --font-size-body: clamp(1rem, 1.7vw, 1.5rem);
+  --font-size-small: clamp(0.875rem, 1.2vw, 1rem);
+  --font-size-button: 0.875rem;
+
+  /* Layout */
+  --container-max-width: 90rem; /* 1440px */
+  --container-padding: 1.25rem; /* 20px */
+  --section-padding: 3.125rem; /* 50px */
+}
+
+/* Layout for tablet and mobile devices */
+/* Tablet */
+@media (min-width: 48rem) {
+  :root {
+    --container-padding: 1.875rem; /* 30px */
+  }
+}
+
+/* Laptop and desktop */
+@media (min-width: 64rem) {
+  :root {
+    --container-padding: 2.8125rem; /* 45px */
+    --section-padding: 6.25rem; /* 100px */
+  }
 }
