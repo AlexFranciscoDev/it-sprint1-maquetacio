@@ -1,6 +1,15 @@
 /*
     Aquí va tu código CSS
 */
-body {
-    background: black;
+
+@font-face {
+    font-family: "Inter";
+    src: url("../assets/fonts/Inter-VariableFont.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+h2 {
+    font-family: "Inter", Helvetica, Arial, sans-serif;;
 }
