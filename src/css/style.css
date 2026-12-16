@@ -1,8 +1,6 @@
-/*
-    Aquí va tu código CSS
-*/
-
-/* 1. Typography */
+/* ==================================================
+   01. TYPOGRAPHY
+   ================================================== */
 
 @font-face {
   font-family: "Inter";
@@ -21,7 +19,9 @@
   font-display: swap;
 }
 
-/* 2. Design Tokens */
+/* ==================================================
+   02. DESIGN TOKENS
+   ================================================== */
 :root {
   /* Colors */
   --color-background: #000000;
@@ -41,7 +41,7 @@
   --font-weight-bold: 700;
 
   /* Font sizes */
-  --font-size-h1: clamp(2.5rem, 8vw, 7rem);
+  --font-size-h1: clamp(3rem, 2rem + 6vw, 7rem);
   --font-size-h2: clamp(1.75rem, 4vw, 3.5rem);
   --font-size-h3: clamp(1.25rem, 2vw, 1.5rem);
   --font-size-body: clamp(1rem, 1.7vw, 1.5rem);
@@ -70,7 +70,9 @@
   }
 }
 
-/* Reset styles */
+/* ==================================================
+   03. CSS RESET
+   ================================================== */
 * {
   box-sizing: border-box;
 }
@@ -101,7 +103,9 @@ select {
   font: inherit;
 }
 
-/* Global styles */
+/* ==================================================
+   04. GLOBAL STYLES
+   ================================================== */
 body {
   background-color: var(--color-background);
   color: var(--color-text-primary);
@@ -143,7 +147,42 @@ small {
   color: var(--color-text-secondary);
 }
 
-/* Layout utilities */
+/* ==================================================
+   05. BUTTONS
+   ================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.875rem 2rem;
+  background-color: var(--color-text-primary);
+  color: var(--color-background);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-button);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.2;
+  text-decoration: none;
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all ease-in-out 300ms;
+  letter-spacing: 2px;
+}
+
+.btn::after {
+  content: "→";
+  font-size: 1.2em;
+}
+
+.btn:hover {
+  background-color: #dcdcdc;
+  transform: translateY(-6px);
+}
+
+/* ==================================================
+   06. LAYOUT UTILITIES
+   ================================================== */
 .container {
   max-width: var(--container-max-width);
   margin: 0 auto;
@@ -154,7 +193,9 @@ small {
   padding-block: var(--section-padding);
 }
 
-/* Header */
+/* ==================================================
+   07. HEADER
+   ================================================== */
 header {
   display: flex;
   justify-content: space-between;
@@ -184,6 +225,31 @@ header ul li {
   font-size: var(--font-size-small);
   letter-spacing: 3px;
   text-align: center;
+}
+
+/* ==================================================
+   08. HERO
+   ================================================== */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: clamp(1.5rem, 4vw, 3rem);
+}
+
+.hero p {
+    max-width: 60%;
+}
+
+@media (max-width: 756px) {
+    .hero {
+        text-align: center;
+        align-items: center;
+    }
+
+    .hero p {
+        max-width: 100%;
+    }
 }
 
 @media (max-width: 756px) {
