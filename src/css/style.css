@@ -227,6 +227,17 @@ header ul li {
   text-align: center;
 }
 
+@media (max-width: 756px) {
+  header {
+    flex-direction: column;
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+
+  header ul {
+    gap: 1rem;
+  }
+}
 /* ==================================================
    08. HERO
    ================================================== */
@@ -252,14 +263,12 @@ header ul li {
     }
 }
 
-@media (max-width: 756px) {
-  header {
-    flex-direction: column;
-    padding-top: 15px;
-    padding-bottom: 15px;
-  }
-
-  header ul {
-    gap: 1rem;
-  }
+/* ==================================================
+   09. VIDEO
+   ================================================== */
+figure iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16/9;
+    border: none;
 }
