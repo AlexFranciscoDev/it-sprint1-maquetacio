@@ -13,6 +13,15 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Oswald";
+  src: url("../assets/fonts/Oswald-VariableFont_wght.ttf")
+    format("truetype");
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* 2. Design Tokens */
 :root {
   /* Colors */
@@ -25,6 +34,7 @@
 
   /* Font family */
   --font-family-base: "Inter", Helvetica, Arial, sans-serif;
+  --font-family-secondary: "Oswald", sans-serif;
 
   /* Font weights */
   --font-weight-regular: 400;
