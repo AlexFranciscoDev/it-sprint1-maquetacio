@@ -370,3 +370,17 @@ small {
   font-size: var(--font-size-small);
 }
 
+/* ==================================================
+   13. OUR CLIENTS
+   ================================================== */
+.clients {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(0.5rem, 4vw, 6rem);
+}
+
+.clients img {
+    width: min(40%, 11rem);
+}
