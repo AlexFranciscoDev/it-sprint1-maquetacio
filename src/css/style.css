@@ -196,7 +196,7 @@ small {
 /* ==================================================
    07. HEADER
    ================================================== */
-header {
+.site-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -207,12 +207,12 @@ header {
   /* position: fixed; */
 }
 
-header .logo {
+.site-header .logo {
   font-size: 20px;
   letter-spacing: 2px;
 }
 
-header ul {
+.site-header ul {
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -220,7 +220,7 @@ header ul {
   padding-inline-start: 0;
 }
 
-header ul li {
+.site-header ul li {
   font-weight: 300;
   font-size: var(--font-size-small);
   letter-spacing: 3px;
@@ -228,13 +228,13 @@ header ul li {
 }
 
 @media (max-width: 756px) {
-  header {
+  .site-header {
     flex-direction: column;
     padding-top: 15px;
     padding-bottom: 15px;
   }
 
-  header ul {
+  .site-header ul {
     gap: 1rem;
   }
 }
@@ -332,3 +332,7 @@ header ul li {
     width: 100%;
   }
 }
+
+/* ==================================================
+   12. PROJECTS
+   ================================================== */

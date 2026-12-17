@@ -10,7 +10,7 @@
   <body>
     <!-- Aquí va tu esqueleto HTML -->
     <!-- Header -->
-    <header class="container">
+    <header class="container site-header">
       <a href="#" class="logo" aria-label="Instrument home">Instrument</a>
       <nav aria-label="Primary">
         <ul>
@@ -54,7 +54,7 @@
         </h2>
       </section>
       <!-- Features -->
-      <section class="container section features">
+      <section class="container section features" aria-label="Featured content">
         <article class="feature">
           <img
             class="feature__image"
@@ -70,7 +70,9 @@
               share an update on our goals, our progress, and the work that
               still needs to be done.
             </p>
-            <a href="#" class="btn">Learn More</a>
+            <a href="#" class="btn" aria-label="Learn More about our representation goals">
+              Learn More
+            </a>
           </div>
         </article>
 
@@ -81,13 +83,15 @@
             src="./src/assets/img/on-air.webp"
             width="921"
             height="692"
-            alt="Illustration of two hands drawing an eye."
+            alt="Person looking through binoculars with 2020 reflected in the lenses."
           />
           <div class="feature__content">
             <p>
-              In our third episode of On Air, we explore all that's happened within the last six months, the reality of showing up every day as a BIPOC employee in Corporate America, and our future vision for diversity, equity, and iclusion.
+              In our third episode of On Air, we explore all that's happened within the last six months, the reality of showing up every day as a BIPOC employee in Corporate America, and our future vision for diversity, equity, and inclusion.
             </p>
-            <a href="#" class="btn">Read more</a>
+            <a href="#" class="btn" aria-label="Read more about On Air episode 3">
+              Read more
+            </a>
           </div>
         </article>
 
@@ -97,7 +101,7 @@
             src="./src/assets/img/digital-experience.webp"
             width="921"
             height="692"
-            alt="Illustration of two hands drawing an eye."
+            alt="	Smartphone displaying an augmented reality experience over a printed image."
           />
           <div class="feature__content">
             <p>
@@ -107,6 +111,41 @@
           </div>
         </article>
       </section>
+
+      <!-- Projects -->
+       <section class="projects container section" aria-label="Projects">
+        <header class="projects__header">
+          <h2>Explore a few of our most impactful projects</h2>
+          <a href="#" class="btn">Our work</a>
+        </header>
+        <div class="projects__grid">
+          <article class="project">
+            <figure>
+              <img
+                src="./src/assets/img/project-levis.webp"
+                width="845"
+                height="550"
+                alt="Mockups of Levi's online store showing denim and clothing collections."
+              />
+            </figure>
+            <h3>Levi's</h3>
+            <p>We partnered with Levi's, an icon of American industry and culture, to reimagine live.com for a new generation of shoppers and the digital future of retail.</p>
+          </article>
+
+          <article class="project">
+            <figure>
+              <img
+                src="./src/assets/img/project-dropbox.webp"
+                width="845"
+                height="550"
+                alt="Person lying upside down on a bed with the word 'life' overlaid."
+              />
+            </figure>
+            <h3>Dropbox Brand Campaign</h3>
+            <p>Dropbox is on a path to becoming a multi-product company. To bring their customers new and old along for that journey, we helped reimagine how Dropbox engages with their audience.</p>
+          </article>
+        </div>
+       </section>
     </main>
 
     <!-- Footer -->
