@@ -384,3 +384,112 @@ small {
 .clients img {
     width: min(40%, 11rem);
 }
+
+/* ==================================================
+   14. CONTACT
+   ================================================== */
+.contact__header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding-bottom: var(--container-padding);
+    text-align: center;
+}
+
+.contact__header p {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-body);
+}
+
+/* Mobile first */
+.contact__form {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+    "first-name"
+    "last-name"
+    "email"
+    "message"
+    "submit";
+    gap: 12px;
+    max-width: 40rem;
+    margin: 0 auto;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-field--first-name {
+    grid-area: first-name;
+}
+
+.form-field--last-name {
+    grid-area: last-name;
+}
+
+.form-field--email {
+    grid-area: email;
+}
+
+.form-field--message {
+    grid-area: message;
+}
+
+.btn-submit {
+    grid-area: submit;
+    margin-top: 1rem;
+    justify-self: center;
+}
+
+.form-field label {
+    color: var(--color-text-secondary);
+    font-size: 1rem;
+    font-weight: var(--font-weight-medium);
+}
+
+input,
+textarea {
+    border: 1px solid var(--color-border);
+    background-color: var(--color-background);
+    padding: 0.875rem 1rem;
+    font-size: 18px;
+    color: var(--color-text-primary);
+}
+
+textarea {
+    resize: vertical;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-text-secondary);
+  opacity: 1;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid var(--color-border);
+    outline-offset: 3px;
+}
+
+.form-field:focus-within label {
+    color: var(--color-border);
+}
+
+
+@media (min-width: 756px) {
+    .contact__form {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+        "first-name last-name"
+        "email email"
+        "message message"
+        "submit submit"
+        ;
+    }
+}
