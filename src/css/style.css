@@ -166,7 +166,7 @@ small {
   border: none;
   border-radius: 9999px;
   cursor: pointer;
-  transition: all ease-in-out 300ms;
+  transition: transform 300ms ease-in-out 0s;
   letter-spacing: 2px;
 }
 
@@ -177,7 +177,23 @@ small {
 
 .btn:hover {
   background-color: #dcdcdc;
-  transform: translateY(-6px);
+}
+
+/* Button animations */
+@media (prefers-reduced-motion: no-preference) {
+  .btn {
+    transition: background-color 300ms ease-in-out,
+                color 300ms ease-in-out;
+  }
+
+  .btn::after {
+    transition: transform 300ms ease-in-out;
+  }
+
+  .btn:hover::after,
+  .btn:focus-visible::after {
+    transform: translateX(5px);
+  }
 }
 
 /* ==================================================
@@ -193,18 +209,32 @@ small {
   padding-block: var(--section-padding);
 }
 
+/* Keep internal link targets below the sticky header. */
+main [id]:target {
+  scroll-margin-top: 11rem;
+}
+
+@media (min-width: 48rem) {
+  main [id]:target {
+    scroll-margin-top: 7.5rem;
+  }
+}
+
 /* ==================================================
    07. HEADER
    ================================================== */
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--color-background);
+
   display: flex;
   justify-content: space-between;
   align-items: center;
   font-family: var(--font-family-secondary);
   text-transform: uppercase;
-  padding-top: 20px;
-  padding-bottom: 20px;
-  /* position: fixed; */
+  padding-block: 20px;
 }
 
 .site-header .logo {
@@ -225,6 +255,12 @@ small {
   font-size: var(--font-size-small);
   letter-spacing: 3px;
   text-align: center;
+  transition: all 250ms ease;
+}
+
+.site-header ul li:hover {
+    color: var(--color-text-secondary);
+    transform: translateX(-4px);
 }
 
 @media (max-width: 756px) {
@@ -236,6 +272,11 @@ small {
 
   .site-header ul {
     gap: 1rem;
+  }
+
+  .site-header ul li:hover {
+    transform: translateX(0px);
+    transform: translateY(-4px);
   }
 }
 /* ==================================================
@@ -368,6 +409,20 @@ small {
   letter-spacing: 0.05em;
   line-height: 1.6;
   font-size: var(--font-size-small);
+}
+
+.project figure {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .project img {
+    transition: transform 500ms ease;
+  }
+
+  .project img:hover {
+    transform: scale(1.05);
+  }
 }
 
 /* ==================================================
@@ -537,6 +592,17 @@ textarea:focus {
     display: flex;
     gap: 20px;
     justify-content: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .site-footer__social img {
+    transition: transform 250ms ease;
+  }
+
+  .site-footer__social a:hover img,
+  .site-footer__social a:focus-visible img {
+    transform: translateY(-4px);
+  }
 }
 
 @media (min-width: 48rem) {
