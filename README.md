@@ -166,19 +166,6 @@ Medición local con Lighthouse 12.8.2 y Chrome 159 en modo sin interfaz. Las pun
 
 En móvil tarda en aparecer el primer contenido (FCP) y en mostrarse el elemento visible de mayor tamaño (LCP). Conviene revisar la carga de las fuentes y medir de nuevo con WOFF2. Lighthouse también señala la ausencia de descripción, el error de consola y un aviso de cookies de terceros.
 
-### Lista de comprobación
-
-- [x] Maquetar las nueve secciones y conectar los enlaces internos disponibles.
-- [x] Comprobar la navegación y el diseño en distintos anchos de pantalla.
-- [x] Validar el CSS con el W3C y revisar el HTML con Nu HTML Checker en local.
-- [x] Comparar la página con PerfectPixel y ejecutar Lighthouse en móvil y escritorio.
-
-- [ ] Omitir el atributo `action` vacío y evitar el envío de datos en la demostración. Revisar los encabezados de los tres artículos y repetir la validación HTML en línea.
-- [ ] Mejorar el contraste de las etiquetas con foco. El gris `#666666` sobre negro alcanza aproximadamente 3,66 a 1.
-- [ ] Revisar teclado, VoiceOver, zoom, movimiento reducido en la cabecera y subtítulos. La puntuación automática de accesibilidad cubre solo parte de estas comprobaciones.
-- [ ] Volver a comprobar el recorte del reproductor en el simulador móvil de Chrome o Edge. No se reprodujo en las pruebas automatizadas.
-- [ ] Confirmar los destinos pendientes, añadir favicon y descripción, repetir Lighthouse y exportar el PDF de entrega.
-
 ## Créditos y licencias
 
 Diseño de Instrument a través de Frontend Practice. El wireframe y el boceto del formulario son ilustraciones de planificación. Revisar los permisos de las imágenes y marcas antes de publicar.
