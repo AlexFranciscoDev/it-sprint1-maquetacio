@@ -513,12 +513,23 @@ textarea:focus {
     flex-direction: column;
     gap: 10px;
     margin: 0px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-family: ui-monospace, monospace;
+    font-size: 0.975rem;
+    font-weight: 500;
 }
 
 .btn--outline {
+    text-transform: uppercase;
     color: var(--color-text-primary);
     background-color: var(--color-background);
     border: 1px solid var(--color-text-primary);
+}
+
+.btn--outline:hover {
+    background-color: var(--color-text-primary);
+    color: var(--color-background);
 }
 
 
@@ -526,4 +537,25 @@ textarea:focus {
     display: flex;
     gap: 20px;
     justify-content: center;
+}
+
+@media (min-width: 48rem) {
+    .site-footer {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+        align-items: end;
+    }
+
+    .site-footer__nav ul {
+        display: grid;
+        grid-template-rows: repeat(4, auto);
+        grid-auto-flow: column;
+        column-gap: clamp(2rem, 10vw, 9rem);
+    }
+
+    .site-footer__social {
+        display: flex;
+        gap: 40px;   
+    }
 }
